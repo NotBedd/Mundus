@@ -161,7 +161,7 @@ Made to let you visualise your world:
 
 ## Installing
 
-Look below to figure out which file you want / need
+Look below to figure out which file you want / need before going to [Releases](https://github.com/NotBedd/Mundus/releases) to download it (click on "Assets" under the latest build if the list of files doesn't show)
 
 **WINDOWS**:
 you have two options:
