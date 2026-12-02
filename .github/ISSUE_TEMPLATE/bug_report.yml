@@ -1,0 +1,12 @@
+name: Bug Report
+description: File a bug report
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Please describe the error in detail, then below it explain what you expected to happen instead
+    validations:
+      required: true
